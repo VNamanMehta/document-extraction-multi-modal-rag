@@ -1,0 +1,12 @@
+Flask
+flask-cors
+python-dotenv
+langchain
+langchain-community
+faiss-cpu
+pymupdf
+google-generativeai
+Pillow
+numpy
+transformers
+torch

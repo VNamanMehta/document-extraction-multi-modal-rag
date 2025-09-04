@@ -1,0 +1,49 @@
+# --- Virtual Environment ---
+# Ignore the virtual environment folder, commonly named venv, env, .venv, etc.
+venv/
+env/
+.venv/
+.env/
+
+# --- Environment Variables ---
+# Ignore environment variable files which contain secrets and configuration.
+.env
+.flaskenv
+*.env.*
+./env
+./.env
+# --- Flask & Python Specific ---
+# Ignore the instance folder which holds local config and databases.
+instance/
+
+# Ignore Python bytecode and cache folders.
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# --- Databases ---
+# Ignore local database files.
+*.sqlite3
+*.db
+dev.db
+
+# --- Editor & IDE Files ---
+# Ignore configuration files from popular editors.
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# --- Testing & Coverage ---
+# Ignore testing artifacts and coverage reports.
+.pytest_cache/
+.coverage
+htmlcov/
+nosetests.xml
+coverage.xml
+
+# --- Log Files ---
+# Ignore log files.
+*.log
+logs/
